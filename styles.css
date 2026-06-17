@@ -14,11 +14,14 @@ header {
   color: black;
   grid-column: 2/6;
   grid-row: 1/2;
+  position: sticky;
+  top: 0px;
 }
 aside {
   background-color: yellow;
   grid-column: 1/2;
   grid-row: 1/6;
+
 }
 main {
   background-color: black;
@@ -26,7 +29,7 @@ main {
   grid-column: 2/6;
   grid-row: 2/6;
 }
-footer{
+footer {
   background-color: rgba(171, 171, 69, 0.858);
   grid-column: 1/6;
 }
