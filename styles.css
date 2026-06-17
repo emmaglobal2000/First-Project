@@ -1,0 +1,21 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: space-around;
+
+}
+.d1 {
+  color: white;
+  background-color: blue;
+  justify-content: space-between;
+  border-radius: 50px;
+  padding: 50px;
+
+  
+
+
+}
