@@ -3,19 +3,30 @@
   margin: 0;
   box-sizing: border-box;
 }
-body{
-    display: flex;
-    justify-content: space-around;
-
+#hero {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(6, minmax(200px, auto));
 }
-.d1 {
+header {
+  background-color: rgb(224, 215, 131);
+  border: 1px solid black;
+  color: black;
+  grid-column: 2/6;
+  grid-row: 1/2;
+}
+aside {
+  background-color: yellow;
+  grid-column: 1/2;
+  grid-row: 1/6;
+}
+main {
+  background-color: black;
   color: white;
-  background-color: blue;
-  justify-content: space-between;
-  border-radius: 50px;
-  padding: 50px;
-
-  
-
-
+  grid-column: 2/6;
+  grid-row: 2/6;
+}
+footer{
+  background-color: rgba(171, 171, 69, 0.858);
+  grid-column: 1/6;
 }
